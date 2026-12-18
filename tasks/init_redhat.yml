@@ -17,7 +17,6 @@
     gpgkey: file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CernVM
     gpgcheck: true
     enabled: true
-    protect: true
   loop: "{{ cvmfs_dnf_repos }}"
 
 - name: Install CernVM yum key
